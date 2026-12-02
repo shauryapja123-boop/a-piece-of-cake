@@ -1,111 +1,91 @@
 const cakes = [
   {
     id: 1,
-    name: "Magical Unicorn & Rainbow",
-    image: "/cakes/unicorn-rainbow.jpg",
-    category: "Birthday favourite",
-    price500: 490,
-    price1kg: 980,
-    desc: "A playful pink celebration cake with plenty of party magic.",
+    name: "Chocolate Chip Muffins",
+    image: "/cakes/chocolate-chip-muffins.jpg",
+    category: "Muffins",
+    prices: [{ size: "50 g", amount: 30 }, { size: "100 g", amount: 60 }],
+    desc: "Soft chocolate chip muffins, freshly baked for a little treat.",
   },
   {
     id: 2,
-    name: "Chocolate Truffle Rosette",
-    image: "/cakes/chocolate-truffle.jpg",
-    category: "Rich & indulgent",
-    price500: 490,
-    price1kg: 980,
-    desc: "Deep chocolate, silky ganache, and delicate rosettes.",
+    name: "Tutti Frutti Muffins",
+    image: "/cakes/tutti-frutti-muffins.jpg",
+    category: "Muffins",
+    prices: [{ size: "50 g", amount: 30 }, { size: "100 g", amount: 60 }],
+    desc: "Fluffy vanilla muffins dotted with colourful tutti frutti.",
   },
   {
     id: 3,
-    name: "Chocolate Birthday Cake",
-    image: "/cakes/birthday-message.jpg",
-    category: "A birthday classic",
-    price500: 490,
-    price1kg: 980,
-    desc: "Rich chocolate finished with a personal birthday message.",
+    name: "Dry Fruit Plum Cake",
+    image: "/cakes/dry-fruit-plum-cake.jpg",
+    category: "Plum cakes",
+    prices: [{ size: "200 g", amount: 250 }, { size: "300 g", amount: 270 }, { size: "500 g", amount: 380 }],
+    desc: "A rich plum cake loaded with premium dry fruits.",
   },
   {
     id: 4,
-    name: "Fresh Tropical Fruit Delight",
-    image: "/cakes/tropical-fruit.jpg",
-    category: "Fresh & fruity",
-    price500: 490,
-    price1kg: 980,
-    desc: "Soft layers, fresh fruit, and a light cream finish.",
+    name: "Double Chocolate Muffin",
+    image: "/cakes/double-chocolate-muffin.jpg",
+    category: "Muffins",
+    prices: [{ size: "50 g", amount: 30 }, { size: "100 g", amount: 60 }],
+    desc: "A rich, moist chocolate muffin for serious chocolate lovers.",
   },
   {
     id: 5,
-    name: "Strawberry Cream Cupcakes",
-    image: "/cakes/strawberry-cupcakes.jpg",
-    category: "Pretty & pink",
-    price500: 490,
-    price1kg: 980,
-    desc: "Fluffy vanilla cupcakes topped with strawberry cream.",
+    name: "Chocolate Truffle Cake",
+    image: "/cakes/chocolate-truffle-cake.jpg",
+    category: "Celebration cakes",
+    prices: [{ size: "500 g", amount: 490 }, { size: "1 kg", amount: 980 }],
+    desc: "Decadent chocolate cake finished with a generous chocolate topping.",
   },
   {
     id: 6,
-    name: "Mint Sprinkle Cupcakes",
-    image: "/cakes/mint-cupcakes.jpg",
-    category: "A little pop of colour",
-    price500: 490,
-    price1kg: 980,
-    desc: "Minty frosting and colourful sprinkles for sharing.",
+    name: "Blue Rosette Birthday Cake",
+    image: "/cakes/blue-rosette-birthday-cake.jpg",
+    category: "Custom celebration cakes",
+    prices: [{ size: "500 g", amount: 490 }, { size: "1 kg", amount: 980 }],
+    desc: "A blue-and-white rosette cake, made to brighten a birthday.",
   },
   {
     id: 7,
-    name: "Raspberry Cream Cake",
-    image: "/cakes/raspberry-cream.jpg",
-    category: "Berry lovely",
-    price500: 490,
-    price1kg: 980,
-    desc: "Delicate cream layers with a bright raspberry finish.",
+    name: "Celebration Brownie Cake",
+    image: "/cakes/celebration-brownie-cake.jpg",
+    category: "Made to order",
+    prices: [],
+    desc: "A brownie celebration cake with candles and festive toppings. Ask us for size and price.",
   },
   {
     id: 8,
-    name: "Coffee Cream Layer Cake",
-    image: "/cakes/coffee-layer.jpg",
-    category: "For the coffee lover",
-    price500: 490,
-    price1kg: 980,
-    desc: "Soft sponge, smooth coffee cream, and chocolate curls.",
+    name: "Personalized Chocolate Cake",
+    image: "/cakes/chocolate-birthday-cake.jpg",
+    category: "Custom celebration cakes",
+    prices: [{ size: "500 g", amount: 490 }, { size: "1 kg", amount: 980 }],
+    desc: "A chocolate birthday cake finished with your own personal message.",
   },
   {
     id: 9,
-    name: "Black Forest Slice Cake",
-    image: "/cakes/black-forest.jpg",
-    category: "Chocolate & cherries",
-    price500: 490,
-    price1kg: 980,
-    desc: "Chocolate sponge, cherry filling, and clouds of cream.",
+    name: "Pastel Blue Birthday Cake",
+    image: "/cakes/pastel-blue-birthday-cake.jpg",
+    category: "Custom celebration cakes",
+    prices: [{ size: "500 g", amount: 490 }, { size: "1 kg", amount: 980 }],
+    desc: "A soft pastel design with blue-and-white frosting and birthday details.",
   },
   {
     id: 10,
-    name: "Lemon Cream Cupcakes",
-    image: "/cakes/lemon-cupcakes.jpg",
-    category: "Bright & buttery",
-    price500: 490,
-    price1kg: 980,
-    desc: "Light lemon cakes with a swirl of sweet citrus cream.",
+    name: "Cherry Cream Celebration Cake",
+    image: "/cakes/cherry-cream-celebration-cake.jpg",
+    category: "Custom celebration cakes",
+    prices: [{ size: "500 g", amount: 490 }, { size: "1 kg", amount: 980 }],
+    desc: "A pink cream cake topped with cherries and festive sprinkles.",
   },
   {
     id: 11,
-    name: "Chocolate Sprinkle Cake",
-    image: "/cakes/chocolate-sprinkle.jpg",
-    category: "Chocolate favourite",
-    price500: 490,
-    price1kg: 980,
-    desc: "A soft chocolate sponge with a glossy sprinkle topping.",
-  },
-  {
-    id: 12,
-    name: "Fudgy Brownie Stack",
-    image: "/cakes/brownie-stack.jpg",
-    category: "A little extra indulgence",
-    price500: 490,
-    price1kg: 980,
-    desc: "Dense, fudgy chocolate squares made for sharing.",
+    name: "Fudgy Chocolate Brownies",
+    image: "/cakes/fudgy-brownies.jpg",
+    category: "Brownies",
+    prices: [{ size: "100 g", amount: 50 }],
+    desc: "Rich, fudgy chocolate brownies, perfect for sharing.",
   },
 ];
 
@@ -138,6 +118,7 @@ export default function App() {
         </a>
         <nav className="nav-links" aria-label="Main navigation">
           <a href="#cakes">Our cakes</a>
+          <a href="#menu">Full menu</a>
           <a href="#about">Our promise</a>
           <a
             href="https://instagram.com/apieceofcakedelhi"
@@ -156,12 +137,12 @@ export default function App() {
         <section className="hero" id="home">
           <img
             className="hero-background"
-            src="/cakes/birthday-message.jpg"
+            src="/cakes/chocolate-birthday-cake.jpg"
             alt="Chocolate cake with Happy Birthday written in chocolate"
           />
           <img
             className="hero-cake-reveal"
-            src="/cakes/birthday-message.jpg"
+            src="/cakes/chocolate-birthday-cake.jpg"
             alt=""
             aria-hidden="true"
           />
@@ -217,9 +198,8 @@ export default function App() {
               <h2>Our little cake shop</h2>
             </div>
             <p className="section-intro">
-              From a favourite classic to a cake made just for you, every slice
-              starts with something lovely. Photos are inspiration; custom
-              designs may vary.
+              Freshly baked muffins, brownies, plum cakes, and celebration
+              cakes. Browse our menu for sizes, flavours, and prices.
             </p>
           </div>
           <div className="cake-grid">
@@ -243,10 +223,15 @@ export default function App() {
                   <h3>{cake.name}</h3>
                   <p className="cake-description">{cake.desc}</p>
                   <div className="cake-card-bottom">
-                    <div className="price-list" aria-label="Available cake sizes">
-                      <span>500 g <strong>₹{cake.price500}</strong></span>
-                      <span>1 kg <strong>₹{cake.price1kg}</strong></span>
-                    </div>
+                    {cake.prices.length > 0 ? (
+                      <div className="price-list" aria-label="Available sizes and prices">
+                        {cake.prices.map((price) => (
+                          <span key={price.size}>{price.size} <strong>₹{price.amount}</strong></span>
+                        ))}
+                      </div>
+                    ) : (
+                      <span className="custom-order-label">Ask for price</span>
+                    )}
                     <button className="order-button" onClick={() => orderCake(cake.name)} aria-label={`Order ${cake.name} on WhatsApp`}>
                       <span aria-hidden="true">↗</span>
                     </button>
@@ -254,6 +239,37 @@ export default function App() {
                 </div>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section className="full-menu-section" id="menu">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">MORE FROM OUR BAKERY</p>
+              <h2>Our full menu</h2>
+            </div>
+            <p className="section-intro">
+              See the complete bakery and café menus, or take a look at our
+              latest bakes.
+            </p>
+          </div>
+          <div className="menu-media-grid">
+            <figure className="menu-board">
+              <img src="/menu/cakes-menu.jpg" alt="A Piece Of Cake celebration cake menu with cake designs and prices" loading="lazy" decoding="async" />
+              <figcaption>Celebration cakes menu</figcaption>
+            </figure>
+            <figure className="menu-board">
+              <img src="/menu/bakery-cafe-menu.jpg" alt="Bakery and café menu with muffins, plum cakes, brownies, and café combos" loading="lazy" decoding="async" />
+              <figcaption>Bakery &amp; café menu</figcaption>
+            </figure>
+            <div className="menu-video-card">
+              <p className="eyebrow">FRESH FROM OUR KITCHEN</p>
+              <h3>A little look behind the bakes</h3>
+              <video controls playsInline preload="metadata" aria-label="Bakery video">
+                <source src="/menu/bakery-menu-video.mp4" type="video/mp4" />
+                Your browser does not support embedded videos.
+              </video>
+            </div>
           </div>
         </section>
 
