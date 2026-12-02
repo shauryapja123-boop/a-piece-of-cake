@@ -1,6 +1,30 @@
 const cakes = [
   {
     id: 1,
+    name: "Muffins Bites",
+    image: "/cakes/muffin-bites.jpg",
+    category: "Muffins",
+    priceRange: "₹30–₹50",
+    desc: "Little chocolate and tutti frutti muffin bites, freshly baked.",
+  },
+  {
+    id: 2,
+    name: "Muffins in Tulip",
+    image: "/cakes/muffins-in-tulip.jpg",
+    category: "Muffins",
+    priceRange: "₹80–₹100",
+    desc: "Freshly baked muffins served in pretty tulip wrappers.",
+  },
+  {
+    id: 3,
+    name: "Cup Cake",
+    image: "/cakes/cup-cake.jpg",
+    category: "Cupcakes",
+    priceRange: "₹60–₹80",
+    desc: "Soft chocolate and tutti frutti cupcakes, baked fresh.",
+  },
+  {
+    id: 4,
     name: "Chocolate Chip Muffins",
     image: "/cakes/chocolate-chip-muffins.jpg",
     category: "Muffins",
@@ -8,7 +32,7 @@ const cakes = [
     desc: "Soft chocolate chip muffins, freshly baked for a little treat.",
   },
   {
-    id: 2,
+    id: 5,
     name: "Tutti Frutti Muffins",
     image: "/cakes/tutti-frutti-muffins.jpg",
     category: "Muffins",
@@ -16,7 +40,7 @@ const cakes = [
     desc: "Fluffy vanilla muffins dotted with colourful tutti frutti.",
   },
   {
-    id: 3,
+    id: 6,
     name: "Dry Fruit Plum Cake",
     image: "/cakes/dry-fruit-plum-cake.jpg",
     category: "Plum cakes",
@@ -24,7 +48,7 @@ const cakes = [
     desc: "A rich plum cake loaded with premium dry fruits.",
   },
   {
-    id: 4,
+    id: 7,
     name: "Double Chocolate Muffin",
     image: "/cakes/double-chocolate-muffin.jpg",
     category: "Muffins",
@@ -32,15 +56,15 @@ const cakes = [
     desc: "A rich, moist chocolate muffin for serious chocolate lovers.",
   },
   {
-    id: 5,
-    name: "Chocolate Truffle Cake",
-    image: "/cakes/chocolate-truffle-cake.jpg",
-    category: "Celebration cakes",
+    id: 8,
+    name: "Choco Chips Plum Cake",
+    image: "/cakes/choco-chips-plum-cake.jpg",
+    category: "Plum cakes",
     prices: [{ size: "500 g", amount: 490 }, { size: "1 kg", amount: 980 }],
-    desc: "Decadent chocolate cake finished with a generous chocolate topping.",
+    desc: "Rich plum cake studded with chocolate chips.",
   },
   {
-    id: 6,
+    id: 9,
     name: "Blue Rosette Birthday Cake",
     image: "/cakes/blue-rosette-birthday-cake.jpg",
     category: "Custom celebration cakes",
@@ -48,7 +72,7 @@ const cakes = [
     desc: "A blue-and-white rosette cake, made to brighten a birthday.",
   },
   {
-    id: 7,
+    id: 10,
     name: "Celebration Brownie Cake",
     image: "/cakes/celebration-brownie-cake.jpg",
     category: "Made to order",
@@ -56,7 +80,7 @@ const cakes = [
     desc: "A brownie celebration cake with candles and festive toppings. Ask us for size and price.",
   },
   {
-    id: 8,
+    id: 11,
     name: "Personalized Chocolate Cake",
     image: "/cakes/chocolate-birthday-cake.jpg",
     category: "Custom celebration cakes",
@@ -64,7 +88,7 @@ const cakes = [
     desc: "A chocolate birthday cake finished with your own personal message.",
   },
   {
-    id: 9,
+    id: 12,
     name: "Pastel Blue Birthday Cake",
     image: "/cakes/pastel-blue-birthday-cake.jpg",
     category: "Custom celebration cakes",
@@ -72,7 +96,7 @@ const cakes = [
     desc: "A soft pastel design with blue-and-white frosting and birthday details.",
   },
   {
-    id: 10,
+    id: 13,
     name: "Cherry Cream Celebration Cake",
     image: "/cakes/cherry-cream-celebration-cake.jpg",
     category: "Custom celebration cakes",
@@ -80,7 +104,7 @@ const cakes = [
     desc: "A pink cream cake topped with cherries and festive sprinkles.",
   },
   {
-    id: 11,
+    id: 14,
     name: "Fudgy Chocolate Brownies",
     image: "/cakes/fudgy-brownies.jpg",
     category: "Brownies",
@@ -223,7 +247,11 @@ export default function App() {
                   <h3>{cake.name}</h3>
                   <p className="cake-description">{cake.desc}</p>
                   <div className="cake-card-bottom">
-                    {cake.prices.length > 0 ? (
+                    {cake.priceRange ? (
+                      <div className="price-list" aria-label="Price range">
+                        <span>Price range <strong>{cake.priceRange}</strong></span>
+                      </div>
+                    ) : cake.prices.length > 0 ? (
                       <div className="price-list" aria-label="Available sizes and prices">
                         {cake.prices.map((price) => (
                           <span key={price.size}>{price.size} <strong>₹{price.amount}</strong></span>
