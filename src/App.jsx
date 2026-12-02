@@ -24,6 +24,22 @@ const cakes = [
     desc: "Soft chocolate and tutti frutti cupcakes, baked fresh.",
   },
   {
+    id: 15,
+    name: "Assorted Muffin Box",
+    image: "/cakes/assorted-muffin-box.jpg",
+    category: "Muffin boxes",
+    prices: [],
+    desc: "A gift-ready box of assorted freshly baked muffins.",
+  },
+  {
+    id: 16,
+    name: "Choco-Chip Muffins",
+    image: "/cakes/choco-chip-muffins-box.jpg",
+    category: "Muffins",
+    prices: [],
+    desc: "Soft, gooey chocolate muffins topped with chocolate chips.",
+  },
+  {
     id: 4,
     name: "Chocolate Chip Muffins",
     image: "/cakes/chocolate-chip-muffins.jpg",
@@ -213,6 +229,43 @@ export default function App() {
           <span><span aria-hidden="true">♡</span> Baked fresh for you</span>
           <i />
           <span><span aria-hidden="true">✦</span> Tailored to your celebration</span>
+        </section>
+
+        <section className="quality-section" aria-labelledby="quality-heading">
+          <div className="quality-heading">
+            <p className="eyebrow">A LITTLE EXTRA PEACE OF MIND</p>
+            <h2 id="quality-heading">Good food starts with <em>good care.</em></h2>
+            <p>We care about what goes into every bake, from our kitchen to your celebrations.</p>
+          </div>
+          <div className="quality-badges">
+            <article className="quality-card">
+              <div className="fssai-logo-wrap">
+                <img src="/trust/fssai-logo.png" alt="FSSAI logo" />
+              </div>
+              <div>
+                <span className="quality-card-label">FOOD SAFETY</span>
+                <h3>FSSAI Registered</h3>
+                <p>Registered food business</p>
+              </div>
+              <span className="quality-check" aria-hidden="true">✓</span>
+            </article>
+            <article className="quality-card">
+              <div className="lab-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M18 7h12M21 7v14L11 38a3 3 0 0 0 2.6 4.5h20.8A3 3 0 0 0 37 38L27 21V7" />
+                  <path d="M16 33h16M20 28h8" />
+                  <circle cx="23" cy="24" r="1.5" />
+                  <circle cx="29" cy="30" r="1.5" />
+                </svg>
+              </div>
+              <div>
+                <span className="quality-card-label">QUALITY CARE</span>
+                <h3>Lab Tested</h3>
+                <p>Quality checked with care</p>
+              </div>
+              <span className="quality-check" aria-hidden="true">✓</span>
+            </article>
+          </div>
         </section>
 
         <section className="cakes-section" id="cakes">
