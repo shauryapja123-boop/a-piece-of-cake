@@ -223,17 +223,18 @@ export default function App() {
 
       <main>
         <section className="hero" id="home">
-          <img
+          <video
             className="hero-background"
-            src="/cakes/chocolate-birthday-cake.jpg"
-            alt="Chocolate cake with Happy Birthday written in chocolate"
-          />
-          <img
-            className="hero-cake-reveal"
-            src="/cakes/chocolate-birthday-cake.jpg"
-            alt=""
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="metadata"
+            poster="/cakes/chocolate-birthday-cake.jpg"
             aria-hidden="true"
-          />
+          >
+            <source src="/videos/homepage-hero.mp4" type="video/mp4" />
+          </video>
           <div className="hero-copy">
             <p className="eyebrow"><span aria-hidden="true">✦</span> PERSONALIZED CAKES · DELHI</p>
             <h1>A wish, written<br />in <em>chocolate.</em></h1>

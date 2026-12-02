@@ -90,9 +90,8 @@ button { cursor: pointer; }
   overflow: hidden;
   background: #1b1314;
 }
-.hero-background, .hero-cake-reveal { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% 48%; }
+.hero-background { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% 48%; }
 .hero-background { z-index: 0; transform: scale(1.09); filter: brightness(.55) saturate(.78) blur(4px); }
-.hero-cake-reveal { z-index: 1; transform: scale(1.13) translateY(2%); animation: bake-cake 9s cubic-bezier(.2,.7,.25,1) infinite; }
 .hero::before { position: absolute; z-index: 2; inset: 0; background: linear-gradient(90deg, rgba(20, 12, 12, .94) 0%, rgba(20, 12, 12, .82) 31%, rgba(20, 12, 12, .39) 58%, rgba(20, 12, 12, .12) 100%), linear-gradient(0deg, rgba(18, 11, 11, .42), transparent 48%); content: ""; pointer-events: none; }
 .hero::after { position: absolute; z-index: 2; inset: 0; background: radial-gradient(ellipse at 76% 57%, rgba(223, 145, 83, .2), transparent 40%); content: ""; mix-blend-mode: screen; animation: oven-glow 9s ease-in-out infinite; pointer-events: none; }
 .hero-copy { position: relative; z-index: 3; max-width: 700px; animation: appear-up .8s both; }
@@ -214,7 +213,6 @@ button { cursor: pointer; }
 .whatsapp:hover { transform: translateY(-4px) scale(1.05); box-shadow: 0 10px 24px rgba(40, 85, 49, .3); }
 
 @keyframes appear-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
-@keyframes bake-cake { 0%, 4% { clip-path: inset(100% 0 0); opacity: .08; filter: brightness(.7) saturate(.72); transform: scale(1.13) translateY(3%); } 14% { clip-path: inset(78% 0 0); opacity: .42; filter: brightness(.76) saturate(.8); transform: scale(1.1) translateY(2%); } 32% { clip-path: inset(40% 0 0); opacity: .84; filter: brightness(.9) saturate(.94); transform: scale(1.07) translateY(1%); } 52%, 88% { clip-path: inset(0); opacity: 1; filter: brightness(1.06) saturate(1.08); transform: scale(1.04) translateY(0); } 95% { clip-path: inset(70% 0 0); opacity: .38; filter: brightness(.76) saturate(.8); transform: scale(1.1) translateY(2%); } 100% { clip-path: inset(100% 0 0); opacity: .08; filter: brightness(.7) saturate(.72); transform: scale(1.13) translateY(3%); } }
 @keyframes bake-progress { 0% { width: 0; } 72%, 100% { width: 100%; } }
 @keyframes oven-glow { 0%, 8% { opacity: .2; } 42% { opacity: .55; } 68%, 82% { opacity: .95; } 100% { opacity: .2; } }
 @keyframes oven-led { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
@@ -262,7 +260,7 @@ button { cursor: pointer; }
   .nav-order { padding: 9px 11px; }
   .hero { min-height: calc(100vh - 98px); min-height: calc(100svh - 98px); align-items: end; padding: 46px 20px 36px; }
   .hero::before { background: linear-gradient(180deg, rgba(20, 12, 12, .12) 0%, rgba(20, 12, 12, .2) 32%, rgba(20, 12, 12, .82) 62%, rgba(20, 12, 12, .97) 100%), linear-gradient(90deg, rgba(20, 12, 12, .12), rgba(20, 12, 12, .08)); }
-  .hero-background, .hero-cake-reveal { object-position: 76% center; }
+  .hero-background { object-position: 76% center; }
   .hero h1 { font-size: clamp(38px, 10.8vw, 54px); }
   .hero-copy { text-align: center; }
   .hero-description { max-width: 390px; margin-right: auto; margin-left: auto; font-size: 13px; }
@@ -315,7 +313,6 @@ button { cursor: pointer; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-  .hero-cake-reveal { clip-path: none; opacity: 1; filter: none; transform: scale(1.04); animation: none; }
   .hero::after { animation: none; opacity: .45; }
   .hero-steam { display: none; }
   .status-rising { display: none; }
