@@ -205,6 +205,7 @@ button { cursor: pointer; }
 .footer-contact { display: flex; flex-direction: column; gap: 5px; text-align: center; }
 .footer-contact span { color: var(--muted); font-size: 9px; }
 .footer-contact a { color: var(--ink); font-size: 12px; font-weight: 700; text-decoration: none; }
+.footer-order-message { max-width: 290px; margin: 4px auto 0; color: var(--muted); font-size: 9px; line-height: 1.5; }
 .footer-instagram { justify-self: end; font-size: 10px; }
 .footer-instagram span { color: var(--berry); }
 .footer-credit { grid-column: 1 / -1; margin: 9px 0 0; padding-top: 15px; border-top: 1px solid var(--line); color: #97877c; font-size: 9px; text-align: center; }

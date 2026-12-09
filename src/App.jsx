@@ -177,14 +177,17 @@ const cakes = [
   },
 ];
 
+const WHATSAPP_PHONE = "917838311108";
+const ORDER_MESSAGE =
+  "You can place your orders and complete your payment directly on 7838311108. Please share your order details there so we can confirm it right away!";
+
+function getWhatsAppUrl(message = ORDER_MESSAGE) {
+  return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
+}
+
 function orderCake(cakeName) {
-  const phone = "918766308478";
-  const message = `Hello, I want to order ${cakeName}`;
-  window.open(
-    `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,
-    "_blank",
-    "noopener,noreferrer"
-  );
+  const message = `Hello, I want to order ${cakeName}. ${ORDER_MESSAGE}`;
+  window.open(getWhatsAppUrl(message), "_blank", "noopener,noreferrer");
 }
 
 export default function App() {
@@ -216,7 +219,7 @@ export default function App() {
             Instagram <span aria-hidden="true">↗</span>
           </a>
         </nav>
-        <a className="nav-order" href="https://wa.me/918766308478" target="_blank" rel="noreferrer">
+        <a className="nav-order" href={getWhatsAppUrl()} target="_blank" rel="noreferrer">
           <span aria-hidden="true">♡</span> Order a cake
         </a>
       </header>
@@ -246,7 +249,7 @@ export default function App() {
               <a className="button button-primary" href="#cakes">
                 Find your cake <span aria-hidden="true">↗</span>
               </a>
-              <a className="button button-text" href="https://wa.me/918766308478" target="_blank" rel="noreferrer">
+              <a className="button button-text" href={getWhatsAppUrl()} target="_blank" rel="noreferrer">
                 Request a custom design
               </a>
             </div>
@@ -411,7 +414,7 @@ export default function App() {
             We believe the best cakes bring people together. Tell us what
             you’re celebrating, and we’ll make something deliciously yours.
           </p>
-          <a className="button button-light" href="https://wa.me/918766308478" target="_blank" rel="noreferrer">
+          <a className="button button-light" href={getWhatsAppUrl()} target="_blank" rel="noreferrer">
             Let’s make it special <span aria-hidden="true">↗</span>
           </a>
         </section>
@@ -427,7 +430,8 @@ export default function App() {
         </a>
         <div className="footer-contact">
           <span>Questions or custom orders?</span>
-          <a href="tel:+918766308478">+91 87663 08478</a>
+          <a href="tel:+917838311108">+91 78383 11108</a>
+          <p className="footer-order-message">{ORDER_MESSAGE}</p>
         </div>
         <a className="footer-instagram" href="https://instagram.com/apieceofcakedelhi" target="_blank" rel="noreferrer">
           Follow our bakes on Instagram <span aria-hidden="true">↗</span>
@@ -436,7 +440,7 @@ export default function App() {
       </footer>
 
       <a
-        href="https://wa.me/918766308478"
+        href={getWhatsAppUrl()}
         target="_blank"
         rel="noreferrer"
         className="whatsapp"
